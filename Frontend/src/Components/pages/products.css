@@ -1,0 +1,84 @@
+/* Container for the column (like col-md-1, but more flexible) */
+.prod-cont {
+    margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem; /* space between cards */
+  justify-content: center; /* or center if you want */
+}
+
+.product-col {
+  flex: 0 0 32%; /* 3 cards per row */
+  max-width: 25%;
+  box-sizing: border-box;
+  gap: 50px;
+}
+
+
+/* Card container */
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 0.375rem; /* similar to Bootstrap's rounded */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  height: 70%;
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+  overflow: hidden;
+}
+
+/* Image styling */
+.product-img {
+  width: 40vh;
+  height: 60%;
+  border-top-left-radius: 0.375rem;
+  border-top-right-radius: 0.375rem;
+  object-fit: cover;
+  
+}
+
+/* Card body */
+.product-body {
+  padding: 1rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Title styling */
+.product-title {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Container to center button with margin top/bottom */
+.button-container {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+/* Button style */
+.product-btn {
+  background-color: #28a745; /* bootstrap btn-success green */
+  color: white;
+  font-size: 1.125rem;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.3rem;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.product-btn:hover {
+  background-color: #218838;
+  text-decoration: none;
+  color: white;
+}
